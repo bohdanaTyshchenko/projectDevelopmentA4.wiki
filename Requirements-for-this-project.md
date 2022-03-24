@@ -1,4 +1,4 @@
-# ## I had to design and develop a digital solution for a time - bank. 
+I had to design and develop a digital solution for a time - bank. 
 
 ## Main purpose of Time bank:
 People can exchange their time and
